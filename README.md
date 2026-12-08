@@ -24,20 +24,3 @@ I'm a wife, mother of 3, and MawMaw to 12, living on a goat farm. My husband and
 [X @JenniferNe83522](https://x.com/JenniferNe83522)
 
 *Cajora Creations, LLC*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
